@@ -10,7 +10,7 @@ Masalah utama: informasi rekap kehadiran terfragmentasi dan lambat tersinkron. M
 
 | **Responden** | **Peran**         | **Temuan (diringkas dari UTS)**                                                                                                           |
 |---------------|-------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
-| R1            | Tidak dicantumkan | Gangguan jaringan/sistem menghambat pengisian; dibutuhkan rekap otomatis, pencarian/filter, notifikasi kehadiran rendah, unduh PDF/Excel. |
+| R1            | Mahasiswa | Gangguan jaringan/sistem menghambat pengisian; dibutuhkan rekap otomatis, pencarian/filter, notifikasi kehadiran rendah, unduh PDF/Excel. |
 | R2, R5        | Mahasiswa         | Pengecekan lama karena dibuka per mata kuliah; belum ada ringkasan hadir, izin, sakit, alpa dalam satu dasbor.                            |
 | R3            | Mahasiswa         | Dasbor terlalu rumit; sering ada mata kuliah tanpa data kehadiran.                                                                        |
 | R4            | Mahasiswa         | Tidak semua dosen mengabsen langsung di SIAKAD; perlu pencarian dan tampilan rekap yang lebih baik.                                       |
