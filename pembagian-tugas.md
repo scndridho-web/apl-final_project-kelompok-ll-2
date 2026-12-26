@@ -12,20 +12,20 @@ M1 = Muh. Ridho Awal Putra, M2 = Muh Iswan, M3 = Nendra Rizkullah Izzatul Ibad. 
 | T04    | Skenario QA                                   | M1      | Selesai    | 2.2                                         |
 | T05    | Utility tree                                  | M1      | Selesai    | Gbr 2.1                                     |
 | T06    | Kendala, concern, driver                      | M1      | Selesai    | 2.3–2.5                                     |
-| T07    | Iterasi ADD 1                                 | M2      | Selesai    | 3.2                                         |
-| T08    | Iterasi ADD 2                                 | M2      | Selesai    | 3.3                                         |
-| T09    | Iterasi ADD 3                                 | M2      | Selesai    | 3.4                                         |
-| T10    | Iterasi ADD 4                                 | M2      | Selesai    | 3.5                                         |
-| T11    | Diagram konteks                               | M3      | Selesai    | Gbr 4.1                                     |
-| T12    | Use case diagram                              | M3      | Selesai    | Gbr 4.2                                     |
-| T13    | Class diagram                                 | M3      | Selesai    | Gbr 4.3                                     |
-| T14    | Sequence diagram                              | M3      | Selesai    | Gbr 4.4–4.5                                 |
-| T15    | Activity diagram                              | M3      | Selesai    | Gbr 4.6                                     |
+| T07    | Iterasi ADD 1                                 | M3      | Selesai    | 3.2                                         |
+| T08    | Iterasi ADD 2                                 | M3      | Selesai    | 3.3                                         |
+| T09    | Iterasi ADD 3                                 | M3      | Selesai    | 3.4                                         |
+| T10    | Iterasi ADD 4                                 | M3      | Selesai    | 3.5                                         |
+| T11    | Diagram konteks                               | M2      | Selesai    | Gbr 4.1                                     |
+| T12    | Use case diagram                              | M2      | Selesai    | Gbr 4.2                                     |
+| T13    | Class diagram                                 | M2      | Selesai    | Gbr 4.3                                     |
+| T14    | Sequence diagram                              | M2      | Selesai    | Gbr 4.4–4.5                                 |
+| T15    | Activity diagram                              | M2      | Selesai    | Gbr 4.6                                     |
 | T16    | State machine diagram                         | M3      | Selesai    | Gbr 4.7                                     |
 | T17    | Component diagram                             | M3      | Selesai    | Gbr 4.8                                     |
 | T18    | Package diagram                               | M3      | Selesai    | Gbr 4.9                                     |
 | T19    | Deployment diagram                            | M2      | Selesai    | Gbr 4.10                                    |
-| T20    | Blueprint dan gaya arsitektur                 | M2      | Selesai    | Gbr 4.11–4.12                               |
+| T20    | Blueprint dan gaya arsitektur                 | M3      | Selesai    | Gbr 4.11–4.12                               |
 | T21    | Publish-Subscribe                             | M2      | Selesai    | Gbr 4.13                                    |
 | T22    | Pola Adapter                                  | M3      | Selesai    | Gbr 4.14                                    |
 | T23    | Pola Strategy                                 | M3      | Selesai    | Gbr 4.15                                    |
